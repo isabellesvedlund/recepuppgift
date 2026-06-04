@@ -1,0 +1,247 @@
+:root {
+    --background: #c99693;
+    --container-background: #f5f5f5;
+}
+
+/* Reset rule */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family:
+        Open Sans,
+        Helvetica Neue,
+        sans-serif;
+    font-size: 10px;
+    background-color: var(--background);
+    letter-spacing: 0.04em;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: white;
+
+    padding-inline: 1.5rem;
+    padding-block: 1rem;
+
+    max-inline-size: 900px;
+    margin-inline: auto;
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #c0392b;
+}
+
+.menu-links {
+    display: flex;
+    gap: 2rem;
+
+    list-style: none;
+
+    padding: 0;
+    margin: 0;
+}
+
+.menu-links a {
+    text-decoration: none;
+    color: black;
+    font-size: 1rem;
+}
+
+.login-btn {
+    border: none;
+    background: #c0392b;
+    color: white;
+
+    padding-inline: 1rem;
+    padding-block: 0.5rem;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+.container {
+    max-inline-size: 900px;
+    margin-inline: auto;
+    background: var(--container-background);
+}
+
+.wrapping {
+    padding-block-start: 0;
+    padding-inline: 1.25rem;
+    padding-block-end: 1.25rem;
+}
+
+.hero-image {
+    inline-size: 100%;
+    block-size: 230px;
+    object-fit: cover;
+    border: 1px solid #ffffff;
+}
+
+h1,
+h2 {
+    font-family:
+        Arial Bold,
+        Arial Narrow Bold,
+        Helvetica Neue,
+        sans-serif;
+    font-weight: bold;
+    margin-block-start: 20px;
+}
+
+h1 {
+    color: #c0392b;
+    font-size: 18px;
+}
+
+.intro {
+    background: #ddd;
+    padding: 10px;
+    margin-block: 10px 20px;
+    font-size: 10px;
+}
+
+h2 {
+    font-size: 14px;
+}
+
+ul,
+ol {
+    padding-inline-start: 20px;
+}
+
+li {
+    margin-block-end: 5px;
+}
+
+.servering {
+    inline-size: 100%;
+}
+
+.gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    inline-size: 100%;
+    margin-block-start: 20px;
+}
+
+.gallery img {
+    flex: 1;
+    inline-size: 100%;
+    block-size: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+@media (min-width: 700px) {
+    .gallery {
+        flex-direction: row;
+    }
+}
+
+.recipe-page {
+    padding: 2rem;
+}
+
+.recipe-grid {
+    display: grid;
+
+    grid-template-columns: 1fr;
+
+    gap: 20px;
+}
+
+.recipe-card {
+    display: block;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    text-decoration: none;
+    color: black;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.recipe-card:hover {
+    transform: translateY(-5px);
+}
+
+.recipe-card img {
+    inline-size: 100%;
+    block-size: 200px;
+    object-fit: cover;
+}
+
+.recipe-content {
+    padding: 1rem;
+}
+
+@media (min-width: 700px) {
+    .recipe-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.contact-page {
+    padding: 2rem;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+}
+
+.contact-form div {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    padding: 0.75rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.submit-btn {
+    border: none;
+    background: #c0392b;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.submit-btn:hover {
+    opacity: 0.9;
+}
